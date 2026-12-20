@@ -1,0 +1,15 @@
+/* Social link to The Blue Alliance — light scheme */
+[data-md-color-scheme="default"] a[href*="thebluealliance"] {
+  color: #1F1F1F;
+}
+
+/* Dark scheme */
+[data-md-color-scheme="slate"] a[href*="thebluealliance"] {
+  color: #ffffff;
+}
+
+/* Make sure the inlined SVG actually takes that colour */
+[data-md-color-scheme="default"] a[href*="thebluealliance"] svg,
+[data-md-color-scheme="slate"] a[href*="thebluealliance"] svg {
+  fill: currentColor;
+}
