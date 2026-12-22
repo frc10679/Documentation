@@ -92,7 +92,6 @@ In this case we are staging all files that have changes made using the `-a` swit
 
 ### Branches
 When working on a project, a best practice to follow is to track each new feature or fix in its own branch.  Branches allow multiple versions of the code to exist in parallel, so you can develop without interfering with the main codebase or other people’s work.  The `main` is typically the production ready code while other branches are for development.
-![Github Branches](../assets/imgs/git_branches.png)
 
 See what branches already exist
 ```
