@@ -4,4 +4,4 @@ icon: lucide/rocket
 
 # Welcome
 
-Created to document Wirewolves procedures across business, electrical, hardware, safety, and software practices while making it accessible to everyone.
+This website was created to document The Wirewolves procedures across the business & Technology departments while making it accessible to everyone.
