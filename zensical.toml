@@ -40,8 +40,17 @@ nav = [
 #        "path",
 #      ] },
       { "Software" = [
-        "control_systems/software/git_training.md",
-      ] }
+        "control_systems/software/index.md", 
+        { "Tutorials" = [
+          "control_systems/software/tutorials/git_training.md",
+        ] },
+#       { "Guides" = [
+#         "path",
+#       ] },
+#       { "References" = [
+#         "path",
+#       ] }
+      ] },
     ] },
 #    { "Engineering" = [
 #      { "Design" = [
@@ -51,7 +60,7 @@ nav = [
 #        "path",
 #      ] }
 #    ] }
-  ] },
+   ] },
   { "Dictionary" = "dictionary.md" }
 ]
 
