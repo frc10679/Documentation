@@ -10,7 +10,7 @@ permissions:
   contents: read
 
 jobs:
-  check compliance:
+  check_compliance:
     runs-on: ubuntu-latest
 
     steps:
