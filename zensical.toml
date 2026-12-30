@@ -60,7 +60,7 @@ nav = [
 #        "path",
 #      ] }
 #    ] }
-   ] },
+  ] },
   { "Dictionary" = "dictionary.md" }
 ]
 
